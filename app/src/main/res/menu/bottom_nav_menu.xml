@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:title="ホーム"
+        android:icon="@android:drawable/ic_menu_today" />
+
+    <item
+        android:id="@+id/nav_calendar"
+        android:title="カレンダー"
+        android:icon="@android:drawable/ic_menu_month" />
+
+    <item
+        android:id="@+id/nav_input"
+        android:title="入力"
+        android:icon="@android:drawable/ic_menu_edit" />
+
+</menu>

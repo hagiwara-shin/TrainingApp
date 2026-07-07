@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">TrainingApp</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="tv_parts">部 位</string>
+    <string name="tv_exercise">種 目</string>
+    <string name="tv_weight">重  量</string>
+    <string name="tv_reps">レップ数</string>
+    <string name="tv_kg">　kg</string>
+    <string name="tv_times">　回</string>
+    <string name="bt_set">セット追加</string>
+    <string name="bt_save">保　存</string>
+    <string name="tv_memo">メ　モ</string>
+    <string name="ts_warnInput">数値を入力して下さい</string>
+    <string name="ts_warnSets">セットを追加してください</string>
+    <string name="ts_save">保存しました</string>
+    <string name="tv_max">MAX重量</string>
+    <string name="tv_chest"> 胸</string>
+    <string name="tv_back">背中</string>
+    <string name="tv_sholder"> 肩</string>
+    <string name="tv_arm"> 腕</string>
+    <string name="tv_leg"> 脚</string>
+    <string name="tv_default">―</string>
+    <string name="tv_defaultWeight">―kg</string>
+    <string name="tv_pre">前回のトレーニング</string>
+    <string name="tv_prevSets">前回 </string>
+    <string name="tv_sets">今回</string>
+    <string-array name="parts_list">
+        <item>胸</item>
+        <item>背中</item>
+        <item>肩</item>
+        <item>腕</item>
+        <item>脚</item>
+    </string-array>
+</resources>
