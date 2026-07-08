@@ -1,4 +1,4 @@
-#TrainingApp
+# TrainingApp
 
 ## アプリ概要
 トレーニングの履歴を記録するアプリです。
